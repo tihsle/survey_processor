@@ -1,0 +1,26 @@
+Survey 1 Output:
+{
+  "sentiment": "positive",
+  "main_topic": "Response Time",
+  "attention_needed": false,
+  "reason": "The customer praised the fast and helpful resolution of their login issue.",
+  "scrubbed_input": "[PERSON] fixed my login issue on ticket [ID] in ten minutes. Super helpful!"
+}
+
+Survey 2 Output:
+{
+  "sentiment": "negative",
+  "main_topic": "Unresolved Issue & Churn",
+  "attention_needed": true,
+  "reason": "The issue remains unresolved without a callback and the customer threatens to cancel service.",
+  "scrubbed_input": "Still broken!! Nobody called me back at [PHONE] or [EMAIL]. Canceling my service."
+}
+
+Survey 3 Output:
+{
+  "sentiment": "neutral",
+  "main_topic": "Resolution Speed",
+  "attention_needed": false,
+  "reason": "Although the resolution took three days, the issue was ultimately fixed.",
+  "scrubbed_input": "Ticket [ID] took three days to close, which was slow, though the final fix worked."
+}
