@@ -1,3 +1,10 @@
+sample_surveys = [
+        {"text": "Sarah Jenkins fixed my login issue on ticket #88412 in ten minutes. Super helpful!", "names": ["Sarah Jenkins"]},
+        {"text": "Still broken!! Nobody called me back at 555-019-8372 or john.doe@example.com. Canceling my service.", "names": ["John Doe"]},
+        {"text": "Ticket TKT-99201 took three days to close, which was slow, though the final fix worked.", "names": []}
+    ]
+==========================
+
 Survey 1 Output:
 {
   "sentiment": "positive",
